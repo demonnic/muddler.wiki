@@ -14,7 +14,7 @@ The `\` character in json strings is the escape character, so for regex and the 
     "isFolder": "no", // is this a folder? Defaults to no. Set to yes if you want to define a trigger folder with no patterns in triggers.json
     "command": "score", // send a command when the trigger fires. like putting something in command in the editor
     "multiline": "no", // same as checking the AND / Multi-line (delta) checkbox. Defaults to no
-    "multielineDelta": "0", // Integer, same as the box beneath the multiline checkbox
+    "multilineDelta": "0", // Integer, same as the box beneath the multiline checkbox
     "matchall": "no", // Like checking the "match all" checkbox. Defaults to no
     "filter": "no", // Like checking "only pass matches" in the trigger editor. defaults to no.
     "fireLength": "0", // Integer, like the fire length spinner in the trigger editor. Default to 0
