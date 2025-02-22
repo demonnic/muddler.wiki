@@ -25,7 +25,7 @@ Uses a docker container I maintain so that you don't have to manage your own Jav
 * Create a script to run muddler using docker
   * For a system running bash, you can download the script [HERE](https://raw.githubusercontent.com/demonnic/muddler/main/muddle) and save it anywhere in your path, then make it executable using `chmod +x /path/to/muddle`
   * The main thing is you want to run:
-  * `docker run --pull always --rm -it -u $(id -u):$(id -g) -v $PWD:/$PWD -w /$PWD demonnic/muddler`
+  * `docker run --pull always --rm -it -u $(id -u):$(id -g) -v "$PWD":"/$PWD" -w "/$PWD" demonnic/muddler "$@"`
   * If you do not want it to autoupdate, remove `--pull always` from the command.
   * For Windows without bash, you may need to work on the pathing, and may not need the `-u $(id -u):$(id -g)` portion used to ensure the resulting files have the right user
 
